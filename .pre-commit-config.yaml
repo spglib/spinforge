@@ -24,7 +24,7 @@ repos:
         args: [ "--fix", "--show-fixes"]
         types_or: [python, pyi]
   - repo: https://github.com/astral-sh/ty-pre-commit
-    rev: v0.0.108
+    rev: v1.0.0
     hooks:
       - id: ty
         args: [ --frozen ]
