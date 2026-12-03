@@ -7,7 +7,7 @@ the associated oriented-spin-space-group paper:
 > T. Nomoto, K. Shinohara, H. Watanabe, and R. Arita,
 > “Systematic magnetic structure generation based on oriented spin space
 > groups: Formulation, applications, and high-throughput first-principles
-> calculations,” *Physical Review X* (accepted 2026).
+> calculations,” *Physical Review X* **16**, 041052 (2026).
 > [doi:10.1103/8n3w-h2t1](https://doi.org/10.1103/8n3w-h2t1)
 
 ```bibtex
@@ -16,9 +16,11 @@ the associated oriented-spin-space-group paper:
   title = {Systematic Magnetic Structure Generation Based on Oriented Spin Space Groups:
            Formulation, Applications, and High-Throughput First-Principles Calculations},
   journal = {Physical Review X},
+  volume = {16},
+  issue = {4},
+  pages = {041052},
   year = {2026},
-  doi = {10.1103/8n3w-h2t1},
-  note = {Accepted}
+  doi = {10.1103/8n3w-h2t1}
 }
 ```
 
