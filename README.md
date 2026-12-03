@@ -67,6 +67,24 @@ Please use
 bugs and in-scope feature requests. Security reports follow
 [SECURITY.md](./SECURITY.md).
 
+## Citation
+
+For citation guidance, see the [SpinForge citation page](https://spglib.github.io/spinforge/citation/).
+
+```bibtex
+@article{Nomoto2026SpinForge,
+  author = {Nomoto, Takuya and Shinohara, Kohei and Watanabe, Hikaru and Arita, Ryotaro},
+  title = {Systematic Magnetic Structure Generation Based on Oriented Spin Space Groups:
+           Formulation, Applications, and High-Throughput First-Principles Calculations},
+  journal = {Physical Review X},
+  volume = {16},
+  issue = {4},
+  pages = {041052},
+  year = {2026},
+  doi = {10.1103/8n3w-h2t1}
+}
+```
+
 ## Data attribution and license
 
 Third-party and literature-derived fixture notices are collected in

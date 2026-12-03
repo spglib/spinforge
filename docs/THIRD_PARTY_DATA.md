@@ -90,7 +90,7 @@ The figures were created for:
 > T. Nomoto, K. Shinohara, H. Watanabe, and R. Arita,
 > “Systematic magnetic structure generation based on oriented spin space
 > groups: Formulation, applications, and high-throughput first-principles
-> calculations,” *Physical Review X* (accepted 2026).
+> calculations,” *Physical Review X* **16**, 041052 (2026).
 > [doi:10.1103/8n3w-h2t1](https://doi.org/10.1103/8n3w-h2t1)
 
 They are included with permission from their copyright holder, granted on

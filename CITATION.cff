@@ -35,5 +35,8 @@ preferred-citation:
     - family-names: Arita
       given-names: Ryotaro
   journal: Physical Review X
+  volume: 16
+  issue: 4
+  start: "041052"
   year: 2026
   doi: 10.1103/8n3w-h2t1
